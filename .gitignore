@@ -1,0 +1,13 @@
+# React apps ignore
+node_modules/
+build/
+dist/
+.env
+.env.local
+.env.*.local
+.DS_Store
+coverage/
+*.log
+.idea/
+.vscode/
+
